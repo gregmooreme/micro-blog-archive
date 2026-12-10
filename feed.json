@@ -7,6 +7,15 @@
 	"items": [
 		
 			{
+				"id": "http://gregmoore.micro.blog/2026/12/10/wild-cirrus-clouds-today.html",
+				
+				"content_html": "<p>Wild cirrus clouds today.</p>\n<img src=\"uploads/2026/8144d136-121d-4600-a12f-08f31a65a025.jpg\" width=\"600\" height=\"450\" alt=\"A sky filled with wispy, cirrus clouds stretches above a tree with bare branches.\">\n",
+				"content_text": "Wild cirrus clouds today. \n\n<img src=\"uploads/2026/8144d136-121d-4600-a12f-08f31a65a025.jpg\" width=\"600\" height=\"450\" alt=\"A sky filled with wispy, cirrus clouds stretches above a tree with bare branches.\">\n",
+				"date_published": "2026-12-10T13:07:06-05:00",
+				"url": "https://blog.gregmoore.me/2026/12/10/wild-cirrus-clouds-today.html",
+				"tags": ["photos"]
+			},
+			{
 				"id": "http://gregmoore.micro.blog/2026/12/09/be-mindful-of-what-antique.html",
 				
 				"content_html": "<p>Be mindful of what antique store isle you turn down or you could find yourself in the red fruit district.</p>\n<img src=\"uploads/2026/001b4d1a-c93e-4470-bdd3-368e4a3f566c.jpg\" width=\"600\" height=\"450\" alt=\"A vintage-style illustration features a woman with red hair lounging with large tomatoes and the text Hooker's Pride TOMATOES on a cardboard box.\">\n",
@@ -44,8 +53,8 @@
 			{
 				"id": "http://gregmoore.micro.blog/2026/12/03/vaporwave-playing-softly-in-the.html",
 				
-				"content_html": "<p>Vaporwave playing softly in the afternoon.</p>\n<img src=\"uploads/2026/bf223d33-4b1e-4d08-ac3c-94fa9cef1be3.jpg\" width=\"600\" height=\"450\" alt=\"Light reflections create an abstract pattern on a textured wall, framed by the silhouette of a cylindrical object.\">\n",
-				"content_text": "Vaporwave playing softly in the afternoon.\n\n<img src=\"uploads/2026/bf223d33-4b1e-4d08-ac3c-94fa9cef1be3.jpg\" width=\"600\" height=\"450\" alt=\"Light reflections create an abstract pattern on a textured wall, framed by the silhouette of a cylindrical object.\">\n",
+				"content_html": "<p>Vaporwave playing softly in the afternoon.</p>\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/bf223d33-4b1e-4d08-ac3c-94fa9cef1be3.jpg\" width=\"600\" height=\"450\" alt=\"Light reflections create an abstract pattern on a textured wall, framed by the silhouette of a cylindrical object.\">\n",
+				"content_text": "Vaporwave playing softly in the afternoon.\n\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/bf223d33-4b1e-4d08-ac3c-94fa9cef1be3.jpg\" width=\"600\" height=\"450\" alt=\"Light reflections create an abstract pattern on a textured wall, framed by the silhouette of a cylindrical object.\">\n",
 				"date_published": "2026-12-03T07:47:19-05:00",
 				"url": "https://blog.gregmoore.me/2026/12/03/vaporwave-playing-softly-in-the.html",
 				"tags": ["photos"]
@@ -71,8 +80,8 @@
 			{
 				"id": "http://gregmoore.micro.blog/2026/11/23/if-i-have-to-be.html",
 				
-				"content_html": "<p>If I have to be awake, I should at least enjoy it.</p>\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/1d1976302a.jpg\" width=\"600\" height=\"400\" alt=\"A silhouette of leafless trees and rooftops is set against a clear evening sky with a few scattered clouds illuminated by the setting sun.\">\n",
-				"content_text": "If I have to be awake, I should at least enjoy it.\n\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/1d1976302a.jpg\" width=\"600\" height=\"400\" alt=\"A silhouette of leafless trees and rooftops is set against a clear evening sky with a few scattered clouds illuminated by the setting sun.\">\n",
+				"content_html": "<p>If I have to be awake, I should at least enjoy it.</p>\n<img src=\"uploads/2026/1d1976302a.jpg\" width=\"600\" height=\"400\" alt=\"A silhouette of leafless trees and rooftops is set against a clear evening sky with a few scattered clouds illuminated by the setting sun.\">\n",
+				"content_text": "If I have to be awake, I should at least enjoy it.\n\n<img src=\"uploads/2026/1d1976302a.jpg\" width=\"600\" height=\"400\" alt=\"A silhouette of leafless trees and rooftops is set against a clear evening sky with a few scattered clouds illuminated by the setting sun.\">\n",
 				"date_published": "2026-11-23T08:00:44-05:00",
 				"url": "https://blog.gregmoore.me/2026/11/23/if-i-have-to-be.html",
 				"tags": ["photos"]
@@ -80,8 +89,8 @@
 			{
 				"id": "http://gregmoore.micro.blog/2026/11/22/my-wife-and-i-were.html",
 				
-				"content_html": "<p>My wife and I were lucky enough to see <a href=\"https://djangophonique.com/\">Djangophonic</a> for a second time this year. I can not wait for their new album to be released as I’ve had their first album on repeat for years now.</p>\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/880dd721-bdc3-45a3-ae33-65fcaabbf7d3.jpg\" width=\"600\" height=\"450\" alt=\"The band, Djangophonic, performs on stage with a female singer in a sparkling outfit, accompanied by musicians playing guitar, double bass, and wind instruments, all dressed in white suits.\">\n",
-				"content_text": "My wife and I were lucky enough to see [Djangophonic](https://djangophonique.com/) for a second time this year. I can not wait for their new album to be released as I’ve had their first album on repeat for years now.\n\n\n<img src=\"https://cdn.uploads.micro.blog/5332/2026/880dd721-bdc3-45a3-ae33-65fcaabbf7d3.jpg\" width=\"600\" height=\"450\" alt=\"The band, Djangophonic, performs on stage with a female singer in a sparkling outfit, accompanied by musicians playing guitar, double bass, and wind instruments, all dressed in white suits.\">\n",
+				"content_html": "<p>My wife and I were lucky enough to see <a href=\"https://djangophonique.com/\">Djangophonic</a> for a second time this year. I can not wait for their new album to be released as I’ve had their first album on repeat for years now.</p>\n<img src=\"uploads/2026/880dd721-bdc3-45a3-ae33-65fcaabbf7d3.jpg\" width=\"600\" height=\"450\" alt=\"The band, Djangophonic, performs on stage with a female singer in a sparkling outfit, accompanied by musicians playing guitar, double bass, and wind instruments, all dressed in white suits.\">\n",
+				"content_text": "My wife and I were lucky enough to see [Djangophonic](https://djangophonique.com/) for a second time this year. I can not wait for their new album to be released as I’ve had their first album on repeat for years now.\n\n\n<img src=\"uploads/2026/880dd721-bdc3-45a3-ae33-65fcaabbf7d3.jpg\" width=\"600\" height=\"450\" alt=\"The band, Djangophonic, performs on stage with a female singer in a sparkling outfit, accompanied by musicians playing guitar, double bass, and wind instruments, all dressed in white suits.\">\n",
 				"date_published": "2026-11-22T21:48:32-05:00",
 				"url": "https://blog.gregmoore.me/2026/11/22/my-wife-and-i-were.html",
 				"tags": ["photos","journal","music"]
